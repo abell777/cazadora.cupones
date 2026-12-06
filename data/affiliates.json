@@ -1,10 +1,20 @@
 {
   "_comentario": "Una entrada por tienda, con el dominio base (sin www ni subdominios: es.mibrofit.com se busca como mibrofit.com). Awin publisher ID: 3104528.",
 
-  "_pendiente_anthbot": "Anthbot Denmark y ANTHBOT DE: añadir aquí cuando aparezcan en 'Joined' en Awin. Usa awinmid=ID_DEL_PROGRAMA.",
+  "_pendiente_awin": "Programas de Awin aún NO unidos (añadir aquí cuando aparezcan en 'Joined'): VIVOLABS awinmid=29485, Anthbot Denmark awinmid=127127, brickzonehub awinmid=121692. Usa awinmid=ID_DEL_PROGRAMA y el dominio base de la tienda.",
 
   "mibrofit.com": {
     "network": "awin",
     "trackingUrlTemplate": "https://www.awin1.com/cread.php?awinmid=131533&awinaffid=3104528&clickref=cazadora&p={TARGET_URL}"
+  },
+
+  "lunzo.de": {
+    "network": "awin",
+    "trackingUrlTemplate": "https://www.awin1.com/cread.php?awinmid=69786&awinaffid=3104528&clickref=cazadora&p={TARGET_URL}"
+  },
+
+  "anthbot.com": {
+    "network": "awin",
+    "trackingUrlTemplate": "https://www.awin1.com/cread.php?awinmid=125144&awinaffid=3104528&clickref=cazadora&p={TARGET_URL}"
   }
 }
